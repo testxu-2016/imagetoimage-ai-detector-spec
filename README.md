@@ -23,3 +23,9 @@ Most online AI detectors upload user photos to opaque cloud classifiers. Our imp
 - **Free Browser-Local AI Image Detector:** [https://imagetoimage.online/ai-image-detector](https://imagetoimage.online/ai-image-detector)
 - **JFIF to JPG Converter (No Upload):** [https://imagetoimage.online/jfif-to-jpg](https://imagetoimage.online/jfif-to-jpg)
 - **Live Changelog:** [https://imagetoimage.online/changelog](https://imagetoimage.online/changelog)
+
+## Companion Browser-Local Privacy & Provenance Tools
+
+- [SynthID & C2PA Provenance Inspector](https://imagetoimage.online/synthid-detector) — Inspect Google AI / SynthID metadata, C2PA Content Credentials, and ELA heatmaps locally with zero upload.
+- [Lossless EXIF & GPS Metadata Remover](https://imagetoimage.online/exif-remover) — Strip JPEG APP1-APP15/COM segments and PNG text chunks losslessly in your browser.
+- [All Browser-Local Image Specs](https://github.com/testxu-2016/browser-local-image-tools-spec)
